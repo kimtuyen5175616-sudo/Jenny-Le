@@ -50,11 +50,11 @@ incident_probe=1.5e-3;    % laser power of cw probe  before lens(W)
 %>>
 % absorbance laser power
 % Index of refraction of metal coating at the wavelength of the pump laser
-% n_metal=2.67; % for NbV Nb0.43V0.57 at lamda 660nm
-% k_metal=3.35;
-% sample_reflectance=abs(n_metal-n+(1i)*k_metal)^2/abs(n_metal+n+(1i)*k_metal)^2; % reflectance of the sample surface
-% sample_absorbance=1-sample_reflectance;  % absorbance of sample surface
-sample_absorbance=0.31;
+n_metal=2.63; % for NbV Nb0.43V0.57 at lamda 780nm
+k_metal=3.59;
+sample_reflectance=abs(n_metal-n+(1i)*k_metal)^2/abs(n_metal+n+(1i)*k_metal)^2; % reflectance of the sample surface
+sample_absorbance=1-sample_reflectance;  % absorbance of sample surface
+
 
 air_to_transparent_material_transmittance = 0.97; % set to: ~0.96 for liquid in silica cuvette and air/silica interface
 % Amplitude of the primary cosine component of the absorbed pump laser
