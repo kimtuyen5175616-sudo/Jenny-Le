@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+
+# Python bytecode caching
+**/__pycache__/
+*.pyc
+
+# output plots
+*.pdf
+*.svg
+*.png
